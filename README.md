@@ -1,0 +1,2 @@
+# APPLICATION-SECURITY-UNRESTRICTED-DATABASE-EXTRACTION-SQL-INJECTION-.
+Unrestricted database extraction via SQL injection (SQLi) is a critical security vulnerability where insecure application code allows external input to directly manipulate backend SQL queries. This flaws permits unauthorized actors to bypass logic gates, query database metadata, and dump entire tables or schemas without restriction. 
